@@ -117,12 +117,12 @@ def load_inputs():
             rejected[k] = r["reason"]
     reference = defaultdict(dict)
     for r in read(LABELS / "reference.csv",
-                  "jd_id skill requirement_level supporting_evidence decision_reason review_required"):
+                  "jd_id skill requirement_level supporting_evidence decision_reason review_flag"):
         i, s, quote = r["jd_id"], r["skill"], r["supporting_evidence"]
         require(i in by_id and s in vocab and s not in reference[i], f"Invalid reference {i} {s}")
         require(quote.strip() and quote in by_id[i]["description"], f"Unsupported excerpt {i} {s}")
         require(r["requirement_level"] in LEVELS and r["decision_reason"].strip()
-                and r["review_required"] in {"yes", "no"}, f"Incomplete annotation {i} {s}")
+                and r["review_flag"] in {"yes", "no"}, f"Incomplete annotation {i} {s}")
         reference[i][s] = r
     require(set(reference) == set(ids), "Reference must cover each of these 50 postings")
     return jobs, vocab, aliases, rejected, reference
@@ -156,7 +156,7 @@ def classify(job, ref, vocab, aliases, rejected):
         if s in ref:
             r = ref[s]
             level, quote = r["requirement_level"], r["supporting_evidence"]
-            reason, review = r["decision_reason"], r["review_required"]
+            reason, review = r["decision_reason"], r["review_flag"]
             status = "TP" if s in tp else "FN"
             if s in fn:
                 category = PREF if level == "preferred" else CORE
@@ -174,7 +174,7 @@ def classify(job, ref, vocab, aliases, rejected):
         details.append(dict(jd_id=i, skill=s, predicted_by_model=int(s in raw),
                             expected_in_gold_standard=int(s in ref), classification=status,
                             requirement_level=level, supporting_evidence=quote, decision_reason=reason,
-                            review_required=review, raw_prediction="; ".join(raw.get(s, [])),
+                            review_flag=review, raw_prediction="; ".join(raw.get(s, [])),
                             in_vocabulary=int(s in vocab), error_category=category))
     categories = {d["error_category"] for d in details} - {""}
     levels = {l: join(s for s in ref if ref[s]["requirement_level"] == l) for l in LEVELS}
@@ -184,7 +184,7 @@ def classify(job, ref, vocab, aliases, rejected):
                  expected_count=len(ref), **{k: counts[k] for k in COUNTS},
                  required_skills=levels["required"], responsibility_skills=levels["responsibility"],
                  preferred_skills=levels["preferred"], error_categories=join(categories),
-                 review_required="yes" if any(r["review_required"] == "yes" for r in details) else "no",
+                 review_flag="yes" if any(r["review_flag"] == "yes" for r in details) else "no",
                  annotation_notes=" ".join(notes) or "Explicit skills and preference. See audit for excerpts.")
     return label, details
 
@@ -289,7 +289,7 @@ def main(check=False):
                       normalized_duplicates=len(tokens) - primary["counts"]["predicted_tags"],
                       noncanonical_tokens=dict(Counter(t for t in tokens if t not in vocab)),
                       invalid_after_mapping=sum(d["in_vocabulary"] == "0" for d in audit),
-                      review_ids=[r["jd_id"] for r in labels if r["review_required"] == "yes"])
+                      review_ids=[r["jd_id"] for r in labels if r["review_flag"] == "yes"])
     metrics = dict(**views, patterns=dict(patterns), input_audit=data_audit,
                    preferred_hits=sum(d["classification"] == "TP" for d in preferred),
                    preferred_total=len(preferred))

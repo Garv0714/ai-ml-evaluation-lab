@@ -44,7 +44,7 @@ Invalid or unsupported tags,JD023,API,FP,none,"We need someone who knows Python,
 Invalid or unsupported tags,JD023,Communication,FP,none,Good communication matters in this team.,Remove Communication,Outside the vocabulary. The text mentions communication but the vocabulary has no general communication tag.
 Missed core skills,JD023,REST APIs,FN,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",Include REST APIs,The employer asks for this knowledge. The broader prediction lacks this specificity.
 Missed core skills,JD024,Content Writing,FN,responsibility,You will write guides and product pages.,Include Content Writing,Writing guides and product pages directly requires Content Writing despite its absence from the list.
-Missed preferences,JD024,Research,FN,preferred,"Research is a plus, not a must.",Include Research,Writing guides and product pages directly requires Content Writing despite its absence from the list.
+Missed preferences,JD024,Research,FN,preferred,"Research is a plus, not a must.",Include Research,A plus explicitly described as optional.
 Invalid or unsupported tags,JD025,Kubernetes,FP,none,"We need someone who knows Canva, Google Analytics and Email Marketing.",Remove Kubernetes,The posting gives no requirement or duty supporting Kubernetes.
 Invalid or unsupported tags,JD025,Leadership,FP,none,"We need someone who knows Canva, Google Analytics and Email Marketing.",Remove Leadership,Outside the vocabulary. No approved equivalent.
 Missed preferences,JD025,Social Media Marketing,FN,preferred,"Social Media Marketing is a plus, not a must.",Include Social Media Marketing,A plus explicitly described as optional.

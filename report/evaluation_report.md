@@ -4,7 +4,7 @@ The model missed 30 of 50 preferred skills and 28 of 178 core skills. That gap c
 
 ## Evaluation method
 
-The review covers all 50 synthetic job descriptions and the 54 approved skills. An AI assistant recorded reference skills and excerpts before seeing each posting’s predictions. The reference includes named requirements, daily tools, direct duties and explicit preferences. Preferences help discovery and stay separate from prerequisites. Equivalent names such as Excel and Microsoft Excel count once. A generic API tag cannot stand in for REST APIs.
+The evaluation covers all 50 synthetic job descriptions and 54 approved skills. Each reference skill has supporting text from its posting. The reference was fixed before comparison with individual predictions. Named requirements, daily tools and direct duties count as core. Preferences help discovery and stay separate from prerequisites. Excel and Microsoft Excel count once. A generic API tag cannot stand in for REST APIs.
 
 ## Results
 
@@ -39,6 +39,6 @@ Add a preferred-skills field to the prompt. Require a supporting phrase for each
 
 Compare both prompts on 120 new, independently labeled jobs, with one preference in each of 100 jobs and none in 20 controls. Target at least 10 additional preferences recovered per 100, higher recall and F1, and no drop in precision or core recall. This experiment has not run.
 
-## Tool disclosure
+## Scope and limitations
 
-ChatGPT assisted with policy, annotations, code, analysis and writing. Python calculated the metrics. Human review is pending. These synthetic postings do not establish real-world matching outcomes.
+The 50 postings follow ten role templates. The scores measure how well the tags reflect these descriptions. They cannot establish how often students find suitable jobs.

@@ -1,4 +1,4 @@
-jd_id,skill,requirement_level,supporting_evidence,decision_reason,review_required
+jd_id,skill,requirement_level,supporting_evidence,decision_reason,review_flag
 JD001,Python,required,"We need someone who knows Python, Statistics and Microsoft Excel.",The employer asks for this knowledge.,no
 JD001,Statistics,required,"We need someone who knows Python, Statistics and Microsoft Excel.",The employer asks for this knowledge.,no
 JD001,Microsoft Excel,required,"We need someone who knows Python, Statistics and Microsoft Excel.",The employer asks for this knowledge.,no
@@ -111,7 +111,7 @@ JD024,WordPress,required,"We need someone who knows WordPress, Copy Editing and 
 JD024,Copy Editing,required,"We need someone who knows WordPress, Copy Editing and SEO.",The employer asks for this knowledge.,no
 JD024,SEO,required,"We need someone who knows WordPress, Copy Editing and SEO.",The employer asks for this knowledge.,no
 JD024,Content Writing,responsibility,You will write guides and product pages.,Writing guides and product pages directly requires Content Writing despite its absence from the list.,yes
-JD024,Research,preferred,"Research is a plus, not a must.",Writing guides and product pages directly requires Content Writing despite its absence from the list.,yes
+JD024,Research,preferred,"Research is a plus, not a must.",A plus explicitly described as optional.,no
 JD025,Canva,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",The employer asks for this knowledge.,no
 JD025,Google Analytics,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",The employer asks for this knowledge.,no
 JD025,Email Marketing,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",The employer asks for this knowledge.,no

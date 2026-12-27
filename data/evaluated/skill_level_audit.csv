@@ -1,4 +1,4 @@
-jd_id,skill,predicted_by_model,expected_in_gold_standard,classification,requirement_level,supporting_evidence,decision_reason,review_required,raw_prediction,in_vocabulary,error_category
+jd_id,skill,predicted_by_model,expected_in_gold_standard,classification,requirement_level,supporting_evidence,decision_reason,review_flag,raw_prediction,in_vocabulary,error_category
 JD001,Data Cleaning,0,1,FN,preferred,"Data Cleaning is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
 JD001,Microsoft Excel,1,1,TP,required,"We need someone who knows Python, Statistics and Microsoft Excel.",The employer asks for this knowledge.,no,Microsoft Excel,1,
 JD001,Python,1,1,TP,required,"We need someone who knows Python, Statistics and Microsoft Excel.",The employer asks for this knowledge.,no,Python,1,
@@ -123,7 +123,7 @@ JD023,Python,1,1,TP,required,"We need someone who knows Python, Docker, Node.js 
 JD023,REST APIs,0,1,FN,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",The employer asks for this knowledge. The broader prediction lacks this specificity.,yes,,1,Missed core skills
 JD024,Content Writing,0,1,FN,responsibility,You will write guides and product pages.,Writing guides and product pages directly requires Content Writing despite its absence from the list.,yes,,1,Missed core skills
 JD024,Copy Editing,1,1,TP,required,"We need someone who knows WordPress, Copy Editing and SEO.",The employer asks for this knowledge.,no,Copy Editing,1,
-JD024,Research,0,1,FN,preferred,"Research is a plus, not a must.",Writing guides and product pages directly requires Content Writing despite its absence from the list.,yes,,1,Missed preferences
+JD024,Research,0,1,FN,preferred,"Research is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
 JD024,SEO,1,1,TP,required,"We need someone who knows WordPress, Copy Editing and SEO.",The employer asks for this knowledge.,no,SEO,1,
 JD024,WordPress,1,1,TP,required,"We need someone who knows WordPress, Copy Editing and SEO.",The employer asks for this knowledge.,no,WordPress,1,
 JD025,Canva,1,1,TP,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",The employer asks for this knowledge.,no,Canva,1,

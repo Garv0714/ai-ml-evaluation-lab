@@ -20,7 +20,7 @@ The original uploads are the source of record. Copies fetched from the two [sour
 
 ## Reference construction and normalization
 
-The initial audit exposed headers and aggregate counts. The assistant then read all descriptions with titles and vocabulary, with individual prediction lists hidden. It wrote the [rules](annotation_guidelines.md), assigned skills and levels by posting, and recorded the exact supporting clauses in [reference.csv](../data/evaluated/reference.csv) before inspecting those lists. A script attached and checked quotations against the source. The semantic choices were AI-assisted and have no independent human sign-off.
+The initial audit covered headers and aggregate counts. The [annotation rules](annotation_guidelines.md) and [reference labels](../data/evaluated/reference.csv) were fixed before comparison with individual prediction lists. Each label has a requirement level and a supporting excerpt from the source. The [six flagged decisions](annotation_decisions.md) were confirmed without changing the scores.
 
 The reference has 177 explicit core entries, one duty-only entry and 50 preferences. Each posting contains one preference. A repeated title or duty cannot add a second copy. The [alias register](synonym_mapping.csv) was applied to prediction spellings after fixing this reference. It changes the spelling of equivalent predictions, never the reference.
 

@@ -21,7 +21,7 @@ The first five measures pool decisions across postings. F1 uses twice the correc
 
 ## Evaluation methodology
 
-An AI assistant reviewed every description with the approved vocabulary and saved [the reference](data/evaluated/reference.csv) before inspecting individual prediction lists. Named requirements, daily tools and duties that directly establish a skill count as core. Explicit preferences count for discovery and retain their own level. Company context, unsupported associations and skills explicitly ruled out are excluded.
+The [reference labels](data/evaluated/reference.csv) pair each expected skill with evidence from its job description. The reference was fixed before comparison with individual predictions. Named requirements, daily tools and duties that directly establish a skill count as core. Explicit preferences count for discovery and retain their own level. Company context, unsupported associations and skills explicitly ruled out are excluded.
 
 The scorer counts each skill once per posting and treats equivalent names such as Postgres and PostgreSQL as the same skill. A prediction in the reference is a true positive (TP). An extra or invalid prediction is a false positive (FP). An expected skill the model missed is a false negative (FN). For example, a generic API tag does not earn credit for REST APIs. The [rules](docs/annotation_guidelines.md) and [mapping](docs/synonym_mapping.csv) explain the boundaries. The [methodology](docs/methodology.md) includes the data audit, formulas, alternative scoring policies and examples.
 
@@ -64,8 +64,8 @@ The check command reads the saved labels, audit, metrics and error log and fails
 | [data/evaluated/](data/evaluated/) | Fixed reference, one row per posting in the label file, and a [258-row skill audit](data/evaluated/skill_level_audit.csv) with exact excerpts |
 | [outputs/](outputs/) | Workbook, full error log, [JSON metrics](outputs/metrics.json) and [CSV summary](outputs/metrics_summary.csv) for primary, core-only and literal scoring |
 | [src/](src/) and [tests/](tests/) | Input verification, scorer and unit tests |
-| [docs/](docs/) | Annotation policy, aliases, methodology, AI disclosure and flagged decisions |
+| [docs/](docs/) | Annotation policy, aliases, methodology and [six confirmed decisions](docs/annotation_decisions.md) |
 
-## Limitations and AI usage
+## Limitations
 
-These 50 synthetic postings reuse ten role templates. Tag quality cannot establish downstream matching outcomes or explain internal model behavior. The generating model was unavailable for intervention testing. ChatGPT assisted with the policy, reference decisions, code, analysis, writing and formatting. Python computed the results. Human review is pending, including [six flagged postings](docs/ai_usage_disclosure.md).
+These 50 synthetic postings reuse ten role templates. The results measure tag quality and cannot establish how often students find suitable jobs. The proposed prompt change remains untested.

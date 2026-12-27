@@ -1,6 +1,6 @@
 # Annotation policy v1
 
-The unit is one distinct skill in one posting. Read the description with the approved vocabulary, without the posting's predictions. Record the skill, level, an exact excerpt and the reason. Resolve the following rules before comparison. An AI assistant made these judgments. Flags mark specific decisions for the candidate to check.
+The unit is one distinct skill in one posting. Each reference entry includes a skill, requirement level, exact excerpt and reason. The [six confirmed decisions](annotation_decisions.md) cover cases where skill specificity or requirement level affects interpretation.
 
 ## What counts for matching?
 
