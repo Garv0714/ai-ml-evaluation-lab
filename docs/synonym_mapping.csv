@@ -1,0 +1,14 @@
+raw_tag,canonical_skill,policy,reason
+Excel,Microsoft Excel,accept,Common product shorthand in a list of software skills.
+Financial Modeling,Financial Modelling,accept,US and UK spellings name the same activity.
+JS,JavaScript,accept,Standard language abbreviation in frontend development.
+ML,Machine Learning,accept,Established abbreviation in a model training role.
+Node,Node.js,accept,Runtime shorthand in the backend postings that explicitly name Node.js.
+Postgres,PostgreSQL,accept,Established short name for the same database product.
+API,,reject,The generic term loses the REST constraint.
+Social Media,,reject,The platform category alone does not specify marketing as the activity.
+Communication,,reject,The text mentions communication but the vocabulary has no general communication tag.
+Leadership,,reject,No approved equivalent.
+Teamwork,,reject,No approved equivalent.
+Problem Solving,,reject,No approved equivalent.
+Time Management,,reject,No approved equivalent.

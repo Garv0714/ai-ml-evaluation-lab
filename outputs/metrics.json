@@ -1,0 +1,185 @@
+{
+  "core_only": {
+    "counts": {
+      "exact_matches": 9,
+      "expected_tags": 178,
+      "false_negatives": 28,
+      "false_positives": 50,
+      "jobs": 50,
+      "jobs_with_both": 17,
+      "jobs_with_errors": 41,
+      "jobs_with_missing_skills": 22,
+      "jobs_with_wrong_tags": 36,
+      "predicted_tags": 200,
+      "true_positives": 150
+    },
+    "fractions": {
+      "exact_match_rate": [
+        9,
+        50
+      ],
+      "f1": [
+        300,
+        378
+      ],
+      "incorrect_tag_rate": [
+        50,
+        200
+      ],
+      "missed_skill_rate": [
+        28,
+        178
+      ],
+      "precision": [
+        150,
+        200
+      ],
+      "recall": [
+        150,
+        178
+      ]
+    },
+    "rates": {
+      "exact_match_rate": 0.18,
+      "f1": 0.7936507936507936,
+      "incorrect_tag_rate": 0.25,
+      "missed_skill_rate": 0.15730337078651685,
+      "precision": 0.75,
+      "recall": 0.8426966292134831
+    }
+  },
+  "input_audit": {
+    "invalid_after_mapping": 18,
+    "noncanonical_tokens": {
+      "API": 1,
+      "Communication": 2,
+      "Excel": 5,
+      "Financial Modeling": 4,
+      "JS": 1,
+      "Leadership": 7,
+      "ML": 1,
+      "Node": 4,
+      "Postgres": 1,
+      "Problem Solving": 3,
+      "Social Media": 1,
+      "Teamwork": 3,
+      "Time Management": 1
+    },
+    "normalized_duplicates": 0,
+    "raw_tokens": 200,
+    "review_ids": [
+      "JD023",
+      "JD024",
+      "JD029",
+      "JD038",
+      "JD045",
+      "JD047"
+    ],
+    "vocabulary_size": 54
+  },
+  "literal_only": {
+    "counts": {
+      "exact_matches": 2,
+      "expected_tags": 228,
+      "false_negatives": 74,
+      "false_positives": 46,
+      "jobs": 50,
+      "jobs_with_both": 27,
+      "jobs_with_errors": 48,
+      "jobs_with_missing_skills": 42,
+      "jobs_with_wrong_tags": 33,
+      "predicted_tags": 200,
+      "true_positives": 154
+    },
+    "fractions": {
+      "exact_match_rate": [
+        2,
+        50
+      ],
+      "f1": [
+        308,
+        428
+      ],
+      "incorrect_tag_rate": [
+        46,
+        200
+      ],
+      "missed_skill_rate": [
+        74,
+        228
+      ],
+      "precision": [
+        154,
+        200
+      ],
+      "recall": [
+        154,
+        228
+      ]
+    },
+    "rates": {
+      "exact_match_rate": 0.04,
+      "f1": 0.719626168224299,
+      "incorrect_tag_rate": 0.23,
+      "missed_skill_rate": 0.32456140350877194,
+      "precision": 0.77,
+      "recall": 0.6754385964912281
+    }
+  },
+  "patterns": {
+    "Invalid or unsupported tags": 30,
+    "Missed core skills": 28,
+    "Missed preferences": 30
+  },
+  "preferred_hits": 20,
+  "preferred_total": 50,
+  "primary": {
+    "counts": {
+      "exact_matches": 4,
+      "expected_tags": 228,
+      "false_negatives": 58,
+      "false_positives": 30,
+      "jobs": 50,
+      "jobs_with_both": 19,
+      "jobs_with_errors": 46,
+      "jobs_with_missing_skills": 39,
+      "jobs_with_wrong_tags": 26,
+      "predicted_tags": 200,
+      "true_positives": 170
+    },
+    "fractions": {
+      "exact_match_rate": [
+        4,
+        50
+      ],
+      "f1": [
+        340,
+        428
+      ],
+      "incorrect_tag_rate": [
+        30,
+        200
+      ],
+      "missed_skill_rate": [
+        58,
+        228
+      ],
+      "precision": [
+        170,
+        200
+      ],
+      "recall": [
+        170,
+        228
+      ]
+    },
+    "rates": {
+      "exact_match_rate": 0.08,
+      "f1": 0.794392523364486,
+      "incorrect_tag_rate": 0.15,
+      "missed_skill_rate": 0.2543859649122807,
+      "precision": 0.85,
+      "recall": 0.7456140350877193
+    }
+  }
+}

@@ -1,0 +1,89 @@
+pattern,jd_id,skill,classification,level,excerpt,action,reason
+Missed preferences,JD001,Data Cleaning,FN,preferred,"Data Cleaning is a plus, not a must.",Include Data Cleaning,A plus explicitly described as optional.
+Invalid or unsupported tags,JD001,Teamwork,FP,none,"We need someone who knows Python, Statistics and Microsoft Excel.",Remove Teamwork,Outside the vocabulary. No approved equivalent.
+Missed preferences,JD002,HTML,FN,preferred,Nice to have: HTML.,Include HTML,The employer calls this nice to have.
+Missed core skills,JD002,React,FN,required,"You will use React, TypeScript, CSS and JavaScript every day.",Include React,The role uses this skill every day.
+Missed core skills,JD003,Git,FN,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",Include Git,The posting explicitly requires this skill.
+Invalid or unsupported tags,JD003,Leadership,FP,none,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",Remove Leadership,Outside the vocabulary. No approved equivalent.
+Missed preferences,JD003,Python,FN,preferred,Bonus if you have used Python.,Include Python,The employer values this as a bonus.
+Invalid or unsupported tags,JD004,SAP,FP,none,"We need someone who knows Content Writing, Research and WordPress.",Remove SAP,The posting gives no requirement or duty supporting SAP.
+Invalid or unsupported tags,JD005,Machine Learning,FP,none,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",Remove Machine Learning,The posting gives no requirement or duty supporting Machine Learning.
+Missed preferences,JD006,Prototyping,FN,preferred,Nice to have: Prototyping.,Include Prototyping,The employer calls this nice to have.
+Invalid or unsupported tags,JD007,Kubernetes,FP,none,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",Remove Kubernetes,The posting gives no requirement or duty supporting Kubernetes.
+Missed preferences,JD007,Tally,FN,preferred,Bonus if you have used Tally.,Include Tally,The employer values this as a bonus.
+Missed core skills,JD008,Machine Learning,FN,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",Include Machine Learning,The role uses this skill every day.
+Missed preferences,JD008,Pandas,FN,preferred,Bonus if you have used Pandas.,Include Pandas,The employer values this as a bonus.
+Invalid or unsupported tags,JD008,Time Management,FP,none,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",Remove Time Management,Outside the vocabulary. No approved equivalent.
+Missed core skills,JD009,Microsoft Excel,FN,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",Include Microsoft Excel,The employer asks for this knowledge.
+Missed core skills,JD010,HR Operations,FN,required,"You will use Recruiting, Interviewing and HR Operations every day.",Include HR Operations,The role uses this skill every day.
+Missed core skills,JD010,Interviewing,FN,required,"You will use Recruiting, Interviewing and HR Operations every day.",Include Interviewing,The role uses this skill every day.
+Missed preferences,JD010,Microsoft Excel,FN,preferred,"Microsoft Excel is a plus, not a must.",Include Microsoft Excel,A plus explicitly described as optional.
+Invalid or unsupported tags,JD011,Leadership,FP,none,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",Remove Leadership,Outside the vocabulary. No approved equivalent.
+Missed preferences,JD012,HTML,FN,preferred,Bonus if you have used HTML.,Include HTML,The employer values this as a bonus.
+Invalid or unsupported tags,JD012,Kubernetes,FP,none,"You will use CSS, TypeScript and Git every day.",Remove Kubernetes,The posting gives no requirement or duty supporting Kubernetes.
+Missed preferences,JD013,Docker,FN,preferred,Nice to have: Docker.,Include Docker,The employer calls this nice to have.
+Missed core skills,JD013,PostgreSQL,FN,required,"You will use Node.js, PostgreSQL and Python every day.",Include PostgreSQL,The role uses this skill every day.
+Invalid or unsupported tags,JD013,Problem Solving,FP,none,"You will use Node.js, PostgreSQL and Python every day.",Remove Problem Solving,Outside the vocabulary. No approved equivalent.
+Missed core skills,JD014,Content Writing,FN,required,"We need someone who knows Research, SEO and Content Writing.",Include Content Writing,The employer asks for this knowledge.
+Missed preferences,JD014,WordPress,FN,preferred,"WordPress is a plus, not a must.",Include WordPress,A plus explicitly described as optional.
+Missed core skills,JD015,Canva,FN,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",Include Canva,The posting explicitly requires this skill.
+Invalid or unsupported tags,JD015,Leadership,FP,none,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",Remove Leadership,Outside the vocabulary. No approved equivalent.
+Missed preferences,JD015,Social Media Marketing,FN,preferred,Bonus if you have used Social Media Marketing.,Include Social Media Marketing,The employer values this as a bonus.
+Missed core skills,JD016,Figma,FN,required,"You must be comfortable with Prototyping, Figma and Design Systems.",Include Figma,The posting explicitly requires this skill.
+Missed preferences,JD016,Wireframing,FN,preferred,Nice to have: Wireframing.,Include Wireframing,The employer calls this nice to have.
+Missed preferences,JD017,GST,FN,preferred,Bonus if you have used GST.,Include GST,The employer values this as a bonus.
+Invalid or unsupported tags,JD018,Blockchain,FP,none,"Required: Machine Learning, Pandas, SQL and PyTorch.",Remove Blockchain,The posting gives no requirement or duty supporting Blockchain.
+Missed preferences,JD018,Statistics,FN,preferred,Bonus if you have used Statistics.,Include Statistics,The employer values this as a bonus.
+Invalid or unsupported tags,JD019,Teamwork,FP,none,"We need someone who knows Microsoft Excel, Customer Support and Written English.",Remove Teamwork,Outside the vocabulary. No approved equivalent.
+Missed core skills,JD019,Written English,FN,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",Include Written English,The employer asks for this knowledge.
+Missed preferences,JD019,Zendesk,FN,preferred,Bonus if you have used Zendesk.,Include Zendesk,The employer values this as a bonus.
+Missed preferences,JD020,HR Operations,FN,preferred,"HR Operations is a plus, not a must.",Include HR Operations,A plus explicitly described as optional.
+Missed preferences,JD021,Python,FN,preferred,Nice to have: Python.,Include Python,The employer calls this nice to have.
+Missed core skills,JD022,HTML,FN,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",Include HTML,The employer asks for this knowledge.
+Invalid or unsupported tags,JD023,API,FP,none,"We need someone who knows Python, Docker, Node.js and REST APIs.",Remove API,Outside the vocabulary. The generic term loses the REST constraint.
+Invalid or unsupported tags,JD023,Communication,FP,none,Good communication matters in this team.,Remove Communication,Outside the vocabulary. The text mentions communication but the vocabulary has no general communication tag.
+Missed core skills,JD023,REST APIs,FN,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",Include REST APIs,The employer asks for this knowledge. The broader prediction lacks this specificity.
+Missed core skills,JD024,Content Writing,FN,responsibility,You will write guides and product pages.,Include Content Writing,Writing guides and product pages directly requires Content Writing despite its absence from the list.
+Missed preferences,JD024,Research,FN,preferred,"Research is a plus, not a must.",Include Research,Writing guides and product pages directly requires Content Writing despite its absence from the list.
+Invalid or unsupported tags,JD025,Kubernetes,FP,none,"We need someone who knows Canva, Google Analytics and Email Marketing.",Remove Kubernetes,The posting gives no requirement or duty supporting Kubernetes.
+Invalid or unsupported tags,JD025,Leadership,FP,none,"We need someone who knows Canva, Google Analytics and Email Marketing.",Remove Leadership,Outside the vocabulary. No approved equivalent.
+Missed preferences,JD025,Social Media Marketing,FN,preferred,"Social Media Marketing is a plus, not a must.",Include Social Media Marketing,A plus explicitly described as optional.
+Invalid or unsupported tags,JD026,Leadership,FP,none,"We need someone who knows Wireframing, Design Systems and Figma.",Remove Leadership,Outside the vocabulary. No approved equivalent.
+Missed preferences,JD026,Prototyping,FN,preferred,"Prototyping is a plus, not a must.",Include Prototyping,A plus explicitly described as optional.
+Missed core skills,JD027,Accounting,FN,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",Include Accounting,The role uses this skill every day.
+Missed core skills,JD027,GST,FN,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",Include GST,The role uses this skill every day.
+Missed preferences,JD027,Microsoft Excel,FN,preferred,Nice to have: Microsoft Excel.,Include Microsoft Excel,The employer calls this nice to have.
+Invalid or unsupported tags,JD027,Problem Solving,FP,none,"You will use GST, Accounting, Tally and Financial Modelling every day.",Remove Problem Solving,Outside the vocabulary. No approved equivalent.
+Missed core skills,JD028,Machine Learning,FN,required,"You will use Machine Learning, Pandas and PyTorch every day.",Include Machine Learning,The role uses this skill every day.
+Missed core skills,JD029,Zendesk,FN,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",Include Zendesk,The posting explicitly requires this skill.
+Invalid or unsupported tags,JD030,Blockchain,FP,none,"Required: Microsoft Excel, HR Operations and Recruiting.",Remove Blockchain,The posting gives no requirement or duty supporting Blockchain.
+Missed preferences,JD030,Interviewing,FN,preferred,"Interviewing is a plus, not a must.",Include Interviewing,A plus explicitly described as optional.
+Invalid or unsupported tags,JD030,Leadership,FP,none,"Required: Microsoft Excel, HR Operations and Recruiting.",Remove Leadership,Outside the vocabulary. No approved equivalent.
+Invalid or unsupported tags,JD031,Communication,FP,none,Good communication matters in this team.,Remove Communication,Outside the vocabulary. The text mentions communication but the vocabulary has no general communication tag.
+Missed preferences,JD031,SQL,FN,preferred,"SQL is a plus, not a must.",Include SQL,A plus explicitly described as optional.
+Missed preferences,JD032,CSS,FN,preferred,Bonus if you have used CSS.,Include CSS,The employer values this as a bonus.
+Missed preferences,JD033,REST APIs,FN,preferred,Nice to have: REST APIs.,Include REST APIs,The employer calls this nice to have.
+Invalid or unsupported tags,JD035,Blockchain,FP,none,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",Remove Blockchain,The posting gives no requirement or duty supporting Blockchain.
+Missed preferences,JD036,Design Systems,FN,preferred,"Design Systems is a plus, not a must.",Include Design Systems,A plus explicitly described as optional.
+Missed preferences,JD037,GST,FN,preferred,Bonus if you have used GST.,Include GST,The employer values this as a bonus.
+Invalid or unsupported tags,JD039,Teamwork,FP,none,"You will use Microsoft Excel, Customer Support and Written English every day.",Remove Teamwork,Outside the vocabulary. No approved equivalent.
+Invalid or unsupported tags,JD040,Leadership,FP,none,"Required: Recruiting, Interviewing and Microsoft Excel.",Remove Leadership,Outside the vocabulary. No approved equivalent.
+Invalid or unsupported tags,JD040,SAP,FP,none,"Required: Recruiting, Interviewing and Microsoft Excel.",Remove SAP,The posting gives no requirement or duty supporting SAP.
+Invalid or unsupported tags,JD041,Machine Learning,FP,none,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",Remove Machine Learning,The posting gives no requirement or duty supporting Machine Learning.
+Missed core skills,JD041,Power BI,FN,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",Include Power BI,The posting explicitly requires this skill.
+Missed preferences,JD041,SQL,FN,preferred,Bonus if you have used SQL.,Include SQL,The employer values this as a bonus.
+Missed preferences,JD042,CSS,FN,preferred,"CSS is a plus, not a must.",Include CSS,A plus explicitly described as optional.
+Missed core skills,JD043,PostgreSQL,FN,required,"Required: REST APIs, PostgreSQL and Node.js.",Include PostgreSQL,The posting explicitly requires this skill.
+Missed core skills,JD043,REST APIs,FN,required,"Required: REST APIs, PostgreSQL and Node.js.",Include REST APIs,The posting explicitly requires this skill.
+Missed core skills,JD044,Copy Editing,FN,required,"Required: SEO, Content Writing and Copy Editing.",Include Copy Editing,The posting explicitly requires this skill.
+Invalid or unsupported tags,JD044,SAP,FP,none,"Required: SEO, Content Writing and Copy Editing.",Remove SAP,The posting gives no requirement or duty supporting SAP.
+Missed preferences,JD045,Canva,FN,preferred,Nice to have: Canva.,Include Canva,The employer calls this nice to have.
+Missed core skills,JD045,Copywriting,FN,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",Include Copywriting,The role uses this skill every day.
+Invalid or unsupported tags,JD045,Social Media,FP,none,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",Remove Social Media,Outside the vocabulary. The platform category alone does not specify marketing as the activity.
+Missed core skills,JD045,Social Media Marketing,FN,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",Include Social Media Marketing,The role uses this skill every day. The broader prediction lacks this specificity.
+Missed core skills,JD046,Design Systems,FN,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",Include Design Systems,The role uses this skill every day.
+Missed core skills,JD046,Figma,FN,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",Include Figma,The role uses this skill every day.
+Invalid or unsupported tags,JD046,Problem Solving,FP,none,"You will use User Research, Design Systems, Figma and Prototyping every day.",Remove Problem Solving,Outside the vocabulary. No approved equivalent.
+Invalid or unsupported tags,JD047,SAP,FP,none,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",Remove SAP,The posting gives no requirement or duty supporting SAP.
+Missed core skills,JD049,Customer Support,FN,required,"You will use Microsoft Excel, Customer Support and Written English every day.",Include Customer Support,The role uses this skill every day.
+Missed core skills,JD049,Microsoft Excel,FN,required,"You will use Microsoft Excel, Customer Support and Written English every day.",Include Microsoft Excel,The role uses this skill every day.

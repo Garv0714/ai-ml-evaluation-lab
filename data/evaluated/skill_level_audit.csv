@@ -1,0 +1,259 @@
+jd_id,skill,predicted_by_model,expected_in_gold_standard,classification,requirement_level,supporting_evidence,decision_reason,review_required,raw_prediction,in_vocabulary,error_category
+JD001,Data Cleaning,0,1,FN,preferred,"Data Cleaning is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
+JD001,Microsoft Excel,1,1,TP,required,"We need someone who knows Python, Statistics and Microsoft Excel.",The employer asks for this knowledge.,no,Microsoft Excel,1,
+JD001,Python,1,1,TP,required,"We need someone who knows Python, Statistics and Microsoft Excel.",The employer asks for this knowledge.,no,Python,1,
+JD001,Statistics,1,1,TP,required,"We need someone who knows Python, Statistics and Microsoft Excel.",The employer asks for this knowledge.,no,Statistics,1,
+JD001,Teamwork,1,0,FP,none,"We need someone who knows Python, Statistics and Microsoft Excel.",Outside the vocabulary. No approved equivalent.,no,Teamwork,0,Invalid or unsupported tags
+JD002,CSS,1,1,TP,required,"You will use React, TypeScript, CSS and JavaScript every day.",The role uses this skill every day.,no,CSS,1,
+JD002,HTML,0,1,FN,preferred,Nice to have: HTML.,The employer calls this nice to have.,no,,1,Missed preferences
+JD002,JavaScript,1,1,TP,required,"You will use React, TypeScript, CSS and JavaScript every day.",The role uses this skill every day.,no,JavaScript,1,
+JD002,React,0,1,FN,required,"You will use React, TypeScript, CSS and JavaScript every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD002,TypeScript,1,1,TP,required,"You will use React, TypeScript, CSS and JavaScript every day.",The role uses this skill every day.,no,TypeScript,1,
+JD003,Docker,1,1,TP,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",The posting explicitly requires this skill.,no,Docker,1,
+JD003,Git,0,1,FN,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",The posting explicitly requires this skill.,no,,1,Missed core skills
+JD003,Leadership,1,0,FP,none,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",Outside the vocabulary. No approved equivalent.,no,Leadership,0,Invalid or unsupported tags
+JD003,Node.js,1,1,TP,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",The posting explicitly requires this skill.,no,Node,1,
+JD003,PostgreSQL,1,1,TP,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",The posting explicitly requires this skill.,no,PostgreSQL,1,
+JD003,Python,0,1,FN,preferred,Bonus if you have used Python.,The employer values this as a bonus.,no,,1,Missed preferences
+JD003,REST APIs,1,1,TP,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",The posting explicitly requires this skill.,no,REST APIs,1,
+JD004,Content Writing,1,1,TP,required,"We need someone who knows Content Writing, Research and WordPress.",The employer asks for this knowledge.,no,Content Writing,1,
+JD004,Research,1,1,TP,required,"We need someone who knows Content Writing, Research and WordPress.",The employer asks for this knowledge.,no,Research,1,
+JD004,SAP,1,0,FP,none,"We need someone who knows Content Writing, Research and WordPress.",The posting gives no requirement or duty supporting SAP.,no,SAP,1,Invalid or unsupported tags
+JD004,SEO,1,1,TP,preferred,Bonus if you have used SEO.,The employer values this as a bonus.,no,SEO,1,
+JD004,WordPress,1,1,TP,required,"We need someone who knows Content Writing, Research and WordPress.",The employer asks for this knowledge.,no,WordPress,1,
+JD005,Canva,1,1,TP,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",The employer asks for this knowledge.,no,Canva,1,
+JD005,Copywriting,1,1,TP,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",The employer asks for this knowledge.,no,Copywriting,1,
+JD005,Email Marketing,1,1,TP,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",The employer asks for this knowledge.,no,Email Marketing,1,
+JD005,Google Analytics,1,1,TP,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",The employer asks for this knowledge.,no,Google Analytics,1,
+JD005,Machine Learning,1,0,FP,none,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",The posting gives no requirement or duty supporting Machine Learning.,no,Machine Learning,1,Invalid or unsupported tags
+JD005,Social Media Marketing,1,1,TP,preferred,Bonus if you have used Social Media Marketing.,The employer values this as a bonus.,no,Social Media Marketing,1,
+JD006,Design Systems,1,1,TP,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",The role uses this skill every day.,no,Design Systems,1,
+JD006,Figma,1,1,TP,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",The role uses this skill every day.,no,Figma,1,
+JD006,Prototyping,0,1,FN,preferred,Nice to have: Prototyping.,The employer calls this nice to have.,no,,1,Missed preferences
+JD006,User Research,1,1,TP,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",The role uses this skill every day.,no,User Research,1,
+JD006,Wireframing,1,1,TP,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",The role uses this skill every day.,no,Wireframing,1,
+JD007,Accounting,1,1,TP,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",The employer asks for this knowledge.,no,Accounting,1,
+JD007,Financial Modelling,1,1,TP,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",The employer asks for this knowledge.,no,Financial Modeling,1,
+JD007,GST,1,1,TP,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",The employer asks for this knowledge.,no,GST,1,
+JD007,Kubernetes,1,0,FP,none,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",The posting gives no requirement or duty supporting Kubernetes.,no,Kubernetes,1,Invalid or unsupported tags
+JD007,Microsoft Excel,1,1,TP,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",The employer asks for this knowledge.,no,Microsoft Excel,1,
+JD007,Tally,0,1,FN,preferred,Bonus if you have used Tally.,The employer values this as a bonus.,no,,1,Missed preferences
+JD008,Machine Learning,0,1,FN,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD008,Pandas,0,1,FN,preferred,Bonus if you have used Pandas.,The employer values this as a bonus.,no,,1,Missed preferences
+JD008,Python,1,1,TP,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",The role uses this skill every day.,no,Python,1,
+JD008,PyTorch,1,1,TP,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",The role uses this skill every day.,no,PyTorch,1,
+JD008,SQL,1,1,TP,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",The role uses this skill every day.,no,SQL,1,
+JD008,Statistics,1,1,TP,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",The role uses this skill every day.,no,Statistics,1,
+JD008,Time Management,1,0,FP,none,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",Outside the vocabulary. No approved equivalent.,no,Time Management,0,Invalid or unsupported tags
+JD009,Customer Support,1,1,TP,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",The employer asks for this knowledge.,no,Customer Support,1,
+JD009,Microsoft Excel,0,1,FN,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",The employer asks for this knowledge.,no,,1,Missed core skills
+JD009,Written English,1,1,TP,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",The employer asks for this knowledge.,no,Written English,1,
+JD009,Zendesk,1,1,TP,preferred,Bonus if you have used Zendesk.,The employer values this as a bonus.,no,Zendesk,1,
+JD010,HR Operations,0,1,FN,required,"You will use Recruiting, Interviewing and HR Operations every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD010,Interviewing,0,1,FN,required,"You will use Recruiting, Interviewing and HR Operations every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD010,Microsoft Excel,0,1,FN,preferred,"Microsoft Excel is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
+JD010,Recruiting,1,1,TP,required,"You will use Recruiting, Interviewing and HR Operations every day.",The role uses this skill every day.,no,Recruiting,1,
+JD011,Data Cleaning,1,1,TP,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",The posting explicitly requires this skill.,no,Data Cleaning,1,
+JD011,Leadership,1,0,FP,none,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",Outside the vocabulary. No approved equivalent.,no,Leadership,0,Invalid or unsupported tags
+JD011,Microsoft Excel,1,1,TP,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",The posting explicitly requires this skill.,no,Microsoft Excel,1,
+JD011,Power BI,1,1,TP,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",The posting explicitly requires this skill.,no,Power BI,1,
+JD011,Python,1,1,TP,preferred,Bonus if you have used Python.,The employer values this as a bonus.,no,Python,1,
+JD011,SQL,1,1,TP,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",The posting explicitly requires this skill.,no,SQL,1,
+JD011,Tableau,1,1,TP,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",The posting explicitly requires this skill.,no,Tableau,1,
+JD012,CSS,1,1,TP,required,"You will use CSS, TypeScript and Git every day.",The role uses this skill every day.,no,CSS,1,
+JD012,Git,1,1,TP,required,"You will use CSS, TypeScript and Git every day.",The role uses this skill every day.,no,Git,1,
+JD012,HTML,0,1,FN,preferred,Bonus if you have used HTML.,The employer values this as a bonus.,no,,1,Missed preferences
+JD012,Kubernetes,1,0,FP,none,"You will use CSS, TypeScript and Git every day.",The posting gives no requirement or duty supporting Kubernetes.,no,Kubernetes,1,Invalid or unsupported tags
+JD012,TypeScript,1,1,TP,required,"You will use CSS, TypeScript and Git every day.",The role uses this skill every day.,no,TypeScript,1,
+JD013,Docker,0,1,FN,preferred,Nice to have: Docker.,The employer calls this nice to have.,no,,1,Missed preferences
+JD013,Node.js,1,1,TP,required,"You will use Node.js, PostgreSQL and Python every day.",The role uses this skill every day.,no,Node,1,
+JD013,PostgreSQL,0,1,FN,required,"You will use Node.js, PostgreSQL and Python every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD013,Problem Solving,1,0,FP,none,"You will use Node.js, PostgreSQL and Python every day.",Outside the vocabulary. No approved equivalent.,no,Problem Solving,0,Invalid or unsupported tags
+JD013,Python,1,1,TP,required,"You will use Node.js, PostgreSQL and Python every day.",The role uses this skill every day.,no,Python,1,
+JD014,Content Writing,0,1,FN,required,"We need someone who knows Research, SEO and Content Writing.",The employer asks for this knowledge.,no,,1,Missed core skills
+JD014,Research,1,1,TP,required,"We need someone who knows Research, SEO and Content Writing.",The employer asks for this knowledge.,no,Research,1,
+JD014,SEO,1,1,TP,required,"We need someone who knows Research, SEO and Content Writing.",The employer asks for this knowledge.,no,SEO,1,
+JD014,WordPress,0,1,FN,preferred,"WordPress is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
+JD015,Canva,0,1,FN,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",The posting explicitly requires this skill.,no,,1,Missed core skills
+JD015,Copywriting,1,1,TP,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",The posting explicitly requires this skill.,no,Copywriting,1,
+JD015,Email Marketing,1,1,TP,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",The posting explicitly requires this skill.,no,Email Marketing,1,
+JD015,Google Analytics,1,1,TP,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",The posting explicitly requires this skill.,no,Google Analytics,1,
+JD015,Leadership,1,0,FP,none,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",Outside the vocabulary. No approved equivalent.,no,Leadership,0,Invalid or unsupported tags
+JD015,Social Media Marketing,0,1,FN,preferred,Bonus if you have used Social Media Marketing.,The employer values this as a bonus.,no,,1,Missed preferences
+JD016,Design Systems,1,1,TP,required,"You must be comfortable with Prototyping, Figma and Design Systems.",The posting explicitly requires this skill.,no,Design Systems,1,
+JD016,Figma,0,1,FN,required,"You must be comfortable with Prototyping, Figma and Design Systems.",The posting explicitly requires this skill.,no,,1,Missed core skills
+JD016,Prototyping,1,1,TP,required,"You must be comfortable with Prototyping, Figma and Design Systems.",The posting explicitly requires this skill.,no,Prototyping,1,
+JD016,Wireframing,0,1,FN,preferred,Nice to have: Wireframing.,The employer calls this nice to have.,no,,1,Missed preferences
+JD017,Accounting,1,1,TP,required,"Required: Tally, Accounting and Financial Modelling.",The posting explicitly requires this skill.,no,Accounting,1,
+JD017,Financial Modelling,1,1,TP,required,"Required: Tally, Accounting and Financial Modelling.",The posting explicitly requires this skill.,no,Financial Modeling,1,
+JD017,GST,0,1,FN,preferred,Bonus if you have used GST.,The employer values this as a bonus.,no,,1,Missed preferences
+JD017,Tally,1,1,TP,required,"Required: Tally, Accounting and Financial Modelling.",The posting explicitly requires this skill.,no,Tally,1,
+JD018,Blockchain,1,0,FP,none,"Required: Machine Learning, Pandas, SQL and PyTorch.",The posting gives no requirement or duty supporting Blockchain.,no,Blockchain,1,Invalid or unsupported tags
+JD018,Machine Learning,1,1,TP,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",The posting explicitly requires this skill.,no,Machine Learning,1,
+JD018,Pandas,1,1,TP,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",The posting explicitly requires this skill.,no,Pandas,1,
+JD018,PyTorch,1,1,TP,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",The posting explicitly requires this skill.,no,PyTorch,1,
+JD018,SQL,1,1,TP,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",The posting explicitly requires this skill.,no,SQL,1,
+JD018,Statistics,0,1,FN,preferred,Bonus if you have used Statistics.,The employer values this as a bonus.,no,,1,Missed preferences
+JD019,Customer Support,1,1,TP,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",The employer asks for this knowledge.,no,Customer Support,1,
+JD019,Microsoft Excel,1,1,TP,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",The employer asks for this knowledge.,no,Microsoft Excel,1,
+JD019,Teamwork,1,0,FP,none,"We need someone who knows Microsoft Excel, Customer Support and Written English.",Outside the vocabulary. No approved equivalent.,no,Teamwork,0,Invalid or unsupported tags
+JD019,Written English,0,1,FN,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",The employer asks for this knowledge.,no,,1,Missed core skills
+JD019,Zendesk,0,1,FN,preferred,Bonus if you have used Zendesk.,The employer values this as a bonus.,no,,1,Missed preferences
+JD020,HR Operations,0,1,FN,preferred,"HR Operations is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
+JD020,Interviewing,1,1,TP,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",The employer asks for this knowledge.,no,Interviewing,1,
+JD020,Microsoft Excel,1,1,TP,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",The employer asks for this knowledge.,no,Excel,1,
+JD020,Recruiting,1,1,TP,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",The employer asks for this knowledge.,no,Recruiting,1,
+JD021,Data Cleaning,1,1,TP,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",The posting explicitly requires this skill.,no,Data Cleaning,1,
+JD021,Python,0,1,FN,preferred,Nice to have: Python.,The employer calls this nice to have.,no,,1,Missed preferences
+JD021,SQL,1,1,TP,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",The posting explicitly requires this skill.,no,SQL,1,
+JD021,Statistics,1,1,TP,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",The posting explicitly requires this skill.,no,Statistics,1,
+JD021,Tableau,1,1,TP,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",The posting explicitly requires this skill.,no,Tableau,1,
+JD022,CSS,1,1,TP,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",The employer asks for this knowledge.,no,CSS,1,
+JD022,Git,1,1,TP,preferred,"Git is a plus, not a must.",A plus explicitly described as optional.,no,Git,1,
+JD022,HTML,0,1,FN,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",The employer asks for this knowledge.,no,,1,Missed core skills
+JD022,JavaScript,1,1,TP,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",The employer asks for this knowledge.,no,JS,1,
+JD022,React,1,1,TP,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",The employer asks for this knowledge.,no,React,1,
+JD022,TypeScript,1,1,TP,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",The employer asks for this knowledge.,no,TypeScript,1,
+JD023,API,1,0,FP,none,"We need someone who knows Python, Docker, Node.js and REST APIs.",Outside the vocabulary. The generic term loses the REST constraint.,yes,API,0,Invalid or unsupported tags
+JD023,Communication,1,0,FP,none,Good communication matters in this team.,Outside the vocabulary. The text mentions communication but the vocabulary has no general communication tag.,no,Communication,0,Invalid or unsupported tags
+JD023,Docker,1,1,TP,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",The employer asks for this knowledge.,no,Docker,1,
+JD023,Node.js,1,1,TP,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",The employer asks for this knowledge.,no,Node,1,
+JD023,PostgreSQL,1,1,TP,preferred,Bonus if you have used PostgreSQL.,The employer values this as a bonus.,no,PostgreSQL,1,
+JD023,Python,1,1,TP,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",The employer asks for this knowledge.,no,Python,1,
+JD023,REST APIs,0,1,FN,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",The employer asks for this knowledge. The broader prediction lacks this specificity.,yes,,1,Missed core skills
+JD024,Content Writing,0,1,FN,responsibility,You will write guides and product pages.,Writing guides and product pages directly requires Content Writing despite its absence from the list.,yes,,1,Missed core skills
+JD024,Copy Editing,1,1,TP,required,"We need someone who knows WordPress, Copy Editing and SEO.",The employer asks for this knowledge.,no,Copy Editing,1,
+JD024,Research,0,1,FN,preferred,"Research is a plus, not a must.",Writing guides and product pages directly requires Content Writing despite its absence from the list.,yes,,1,Missed preferences
+JD024,SEO,1,1,TP,required,"We need someone who knows WordPress, Copy Editing and SEO.",The employer asks for this knowledge.,no,SEO,1,
+JD024,WordPress,1,1,TP,required,"We need someone who knows WordPress, Copy Editing and SEO.",The employer asks for this knowledge.,no,WordPress,1,
+JD025,Canva,1,1,TP,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",The employer asks for this knowledge.,no,Canva,1,
+JD025,Email Marketing,1,1,TP,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",The employer asks for this knowledge.,no,Email Marketing,1,
+JD025,Google Analytics,1,1,TP,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",The employer asks for this knowledge.,no,Google Analytics,1,
+JD025,Kubernetes,1,0,FP,none,"We need someone who knows Canva, Google Analytics and Email Marketing.",The posting gives no requirement or duty supporting Kubernetes.,no,Kubernetes,1,Invalid or unsupported tags
+JD025,Leadership,1,0,FP,none,"We need someone who knows Canva, Google Analytics and Email Marketing.",Outside the vocabulary. No approved equivalent.,no,Leadership,0,Invalid or unsupported tags
+JD025,Social Media Marketing,0,1,FN,preferred,"Social Media Marketing is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
+JD026,Design Systems,1,1,TP,required,"We need someone who knows Wireframing, Design Systems and Figma.",The employer asks for this knowledge.,no,Design Systems,1,
+JD026,Figma,1,1,TP,required,"We need someone who knows Wireframing, Design Systems and Figma.",The employer asks for this knowledge.,no,Figma,1,
+JD026,Leadership,1,0,FP,none,"We need someone who knows Wireframing, Design Systems and Figma.",Outside the vocabulary. No approved equivalent.,no,Leadership,0,Invalid or unsupported tags
+JD026,Prototyping,0,1,FN,preferred,"Prototyping is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
+JD026,Wireframing,1,1,TP,required,"We need someone who knows Wireframing, Design Systems and Figma.",The employer asks for this knowledge.,no,Wireframing,1,
+JD027,Accounting,0,1,FN,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD027,Financial Modelling,1,1,TP,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",The role uses this skill every day.,no,Financial Modeling,1,
+JD027,GST,0,1,FN,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD027,Microsoft Excel,0,1,FN,preferred,Nice to have: Microsoft Excel.,The employer calls this nice to have.,no,,1,Missed preferences
+JD027,Problem Solving,1,0,FP,none,"You will use GST, Accounting, Tally and Financial Modelling every day.",Outside the vocabulary. No approved equivalent.,no,Problem Solving,0,Invalid or unsupported tags
+JD027,Tally,1,1,TP,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",The role uses this skill every day.,no,Tally,1,
+JD028,Machine Learning,0,1,FN,required,"You will use Machine Learning, Pandas and PyTorch every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD028,Pandas,1,1,TP,required,"You will use Machine Learning, Pandas and PyTorch every day.",The role uses this skill every day.,no,Pandas,1,
+JD028,Python,1,1,TP,preferred,Bonus if you have used Python.,The employer values this as a bonus.,no,Python,1,
+JD028,PyTorch,1,1,TP,required,"You will use Machine Learning, Pandas and PyTorch every day.",The role uses this skill every day.,no,PyTorch,1,
+JD029,Customer Support,1,1,TP,preferred,Nice to have: Customer Support.,"Answering customers is central, but the posting labels Customer Support as nice to have.",yes,Customer Support,1,
+JD029,Microsoft Excel,1,1,TP,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",The posting explicitly requires this skill.,no,Microsoft Excel,1,
+JD029,Written English,1,1,TP,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",The posting explicitly requires this skill.,no,Written English,1,
+JD029,Zendesk,0,1,FN,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",The posting explicitly requires this skill.,no,,1,Missed core skills
+JD030,Blockchain,1,0,FP,none,"Required: Microsoft Excel, HR Operations and Recruiting.",The posting gives no requirement or duty supporting Blockchain.,no,Blockchain,1,Invalid or unsupported tags
+JD030,HR Operations,1,1,TP,required,"Required: Microsoft Excel, HR Operations and Recruiting.",The posting explicitly requires this skill.,no,HR Operations,1,
+JD030,Interviewing,0,1,FN,preferred,"Interviewing is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
+JD030,Leadership,1,0,FP,none,"Required: Microsoft Excel, HR Operations and Recruiting.",Outside the vocabulary. No approved equivalent.,no,Leadership,0,Invalid or unsupported tags
+JD030,Microsoft Excel,1,1,TP,required,"Required: Microsoft Excel, HR Operations and Recruiting.",The posting explicitly requires this skill.,no,Excel,1,
+JD030,Recruiting,1,1,TP,required,"Required: Microsoft Excel, HR Operations and Recruiting.",The posting explicitly requires this skill.,no,Recruiting,1,
+JD031,Communication,1,0,FP,none,Good communication matters in this team.,Outside the vocabulary. The text mentions communication but the vocabulary has no general communication tag.,no,Communication,0,Invalid or unsupported tags
+JD031,Data Cleaning,1,1,TP,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",The role uses this skill every day.,no,Data Cleaning,1,
+JD031,Microsoft Excel,1,1,TP,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",The role uses this skill every day.,no,Excel,1,
+JD031,Python,1,1,TP,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",The role uses this skill every day.,no,Python,1,
+JD031,SQL,0,1,FN,preferred,"SQL is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
+JD031,Statistics,1,1,TP,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",The role uses this skill every day.,no,Statistics,1,
+JD032,CSS,0,1,FN,preferred,Bonus if you have used CSS.,The employer values this as a bonus.,no,,1,Missed preferences
+JD032,Git,1,1,TP,required,"You will use React, HTML, JavaScript and Git every day.",The role uses this skill every day.,no,Git,1,
+JD032,HTML,1,1,TP,required,"You will use React, HTML, JavaScript and Git every day.",The role uses this skill every day.,no,HTML,1,
+JD032,JavaScript,1,1,TP,required,"You will use React, HTML, JavaScript and Git every day.",The role uses this skill every day.,no,JavaScript,1,
+JD032,React,1,1,TP,required,"You will use React, HTML, JavaScript and Git every day.",The role uses this skill every day.,no,React,1,
+JD033,Git,1,1,TP,required,"Required: Python, Node.js, PostgreSQL and Git.",The posting explicitly requires this skill.,no,Git,1,
+JD033,Node.js,1,1,TP,required,"Required: Python, Node.js, PostgreSQL and Git.",The posting explicitly requires this skill.,no,Node.js,1,
+JD033,PostgreSQL,1,1,TP,required,"Required: Python, Node.js, PostgreSQL and Git.",The posting explicitly requires this skill.,no,Postgres,1,
+JD033,Python,1,1,TP,required,"Required: Python, Node.js, PostgreSQL and Git.",The posting explicitly requires this skill.,no,Python,1,
+JD033,REST APIs,0,1,FN,preferred,Nice to have: REST APIs.,The employer calls this nice to have.,no,,1,Missed preferences
+JD034,Content Writing,1,1,TP,required,"You will use WordPress, Research and Content Writing every day.",The role uses this skill every day.,no,Content Writing,1,
+JD034,Research,1,1,TP,required,"You will use WordPress, Research and Content Writing every day.",The role uses this skill every day.,no,Research,1,
+JD034,SEO,1,1,TP,preferred,Nice to have: SEO.,The employer calls this nice to have.,no,SEO,1,
+JD034,WordPress,1,1,TP,required,"You will use WordPress, Research and Content Writing every day.",The role uses this skill every day.,no,WordPress,1,
+JD035,Blockchain,1,0,FP,none,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",The posting gives no requirement or duty supporting Blockchain.,no,Blockchain,1,Invalid or unsupported tags
+JD035,Canva,1,1,TP,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",The role uses this skill every day.,no,Canva,1,
+JD035,Copywriting,1,1,TP,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",The role uses this skill every day.,no,Copywriting,1,
+JD035,Email Marketing,1,1,TP,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",The role uses this skill every day.,no,Email Marketing,1,
+JD035,Google Analytics,1,1,TP,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",The role uses this skill every day.,no,Google Analytics,1,
+JD035,Social Media Marketing,1,1,TP,preferred,Nice to have: Social Media Marketing.,The employer calls this nice to have.,no,Social Media Marketing,1,
+JD036,Design Systems,0,1,FN,preferred,"Design Systems is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
+JD036,Figma,1,1,TP,required,"Required: User Research, Figma and Wireframing.",The posting explicitly requires this skill.,no,Figma,1,
+JD036,User Research,1,1,TP,required,"Required: User Research, Figma and Wireframing.",The posting explicitly requires this skill.,no,User Research,1,
+JD036,Wireframing,1,1,TP,required,"Required: User Research, Figma and Wireframing.",The posting explicitly requires this skill.,no,Wireframing,1,
+JD037,Accounting,1,1,TP,required,"You will use Financial Modelling, Tally and Accounting every day.",The role uses this skill every day.,no,Accounting,1,
+JD037,Financial Modelling,1,1,TP,required,"You will use Financial Modelling, Tally and Accounting every day.",The role uses this skill every day.,no,Financial Modelling,1,
+JD037,GST,0,1,FN,preferred,Bonus if you have used GST.,The employer values this as a bonus.,no,,1,Missed preferences
+JD037,Tally,1,1,TP,required,"You will use Financial Modelling, Tally and Accounting every day.",The role uses this skill every day.,no,Tally,1,
+JD038,Machine Learning,1,1,TP,preferred,Bonus if you have used Machine Learning.,"Training models is central, but the posting lists Machine Learning as a bonus.",yes,Machine Learning,1,
+JD038,Pandas,1,1,TP,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",The posting explicitly requires this skill.,no,Pandas,1,
+JD038,Python,1,1,TP,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",The posting explicitly requires this skill.,no,Python,1,
+JD038,PyTorch,1,1,TP,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",The posting explicitly requires this skill.,no,PyTorch,1,
+JD038,SQL,1,1,TP,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",The posting explicitly requires this skill.,no,SQL,1,
+JD038,Statistics,1,1,TP,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",The posting explicitly requires this skill.,no,Statistics,1,
+JD039,Customer Support,1,1,TP,required,"You will use Microsoft Excel, Customer Support and Written English every day.",The role uses this skill every day.,no,Customer Support,1,
+JD039,Microsoft Excel,1,1,TP,required,"You will use Microsoft Excel, Customer Support and Written English every day.",The role uses this skill every day.,no,Microsoft Excel,1,
+JD039,Teamwork,1,0,FP,none,"You will use Microsoft Excel, Customer Support and Written English every day.",Outside the vocabulary. No approved equivalent.,no,Teamwork,0,Invalid or unsupported tags
+JD039,Written English,1,1,TP,required,"You will use Microsoft Excel, Customer Support and Written English every day.",The role uses this skill every day.,no,Written English,1,
+JD039,Zendesk,1,1,TP,preferred,"Zendesk is a plus, not a must.",A plus explicitly described as optional.,no,Zendesk,1,
+JD040,HR Operations,1,1,TP,preferred,"HR Operations is a plus, not a must.",A plus explicitly described as optional.,no,HR Operations,1,
+JD040,Interviewing,1,1,TP,required,"Required: Recruiting, Interviewing and Microsoft Excel.",The posting explicitly requires this skill.,no,Interviewing,1,
+JD040,Leadership,1,0,FP,none,"Required: Recruiting, Interviewing and Microsoft Excel.",Outside the vocabulary. No approved equivalent.,no,Leadership,0,Invalid or unsupported tags
+JD040,Microsoft Excel,1,1,TP,required,"Required: Recruiting, Interviewing and Microsoft Excel.",The posting explicitly requires this skill.,no,Microsoft Excel,1,
+JD040,Recruiting,1,1,TP,required,"Required: Recruiting, Interviewing and Microsoft Excel.",The posting explicitly requires this skill.,no,Recruiting,1,
+JD040,SAP,1,0,FP,none,"Required: Recruiting, Interviewing and Microsoft Excel.",The posting gives no requirement or duty supporting SAP.,no,SAP,1,Invalid or unsupported tags
+JD041,Data Cleaning,1,1,TP,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",The posting explicitly requires this skill.,no,Data Cleaning,1,
+JD041,Machine Learning,1,0,FP,none,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",The posting gives no requirement or duty supporting Machine Learning.,no,Machine Learning,1,Invalid or unsupported tags
+JD041,Microsoft Excel,1,1,TP,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",The posting explicitly requires this skill.,no,Microsoft Excel,1,
+JD041,Power BI,0,1,FN,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",The posting explicitly requires this skill.,no,,1,Missed core skills
+JD041,SQL,0,1,FN,preferred,Bonus if you have used SQL.,The employer values this as a bonus.,no,,1,Missed preferences
+JD042,CSS,0,1,FN,preferred,"CSS is a plus, not a must.",A plus explicitly described as optional.,no,,1,Missed preferences
+JD042,Git,1,1,TP,required,"We need someone who knows JavaScript, React and Git.",The employer asks for this knowledge.,no,Git,1,
+JD042,JavaScript,1,1,TP,required,"We need someone who knows JavaScript, React and Git.",The employer asks for this knowledge.,no,JavaScript,1,
+JD042,React,1,1,TP,required,"We need someone who knows JavaScript, React and Git.",The employer asks for this knowledge.,no,React,1,
+JD043,Git,1,1,TP,preferred,Nice to have: Git.,The employer calls this nice to have.,no,Git,1,
+JD043,Node.js,1,1,TP,required,"Required: REST APIs, PostgreSQL and Node.js.",The posting explicitly requires this skill.,no,Node,1,
+JD043,PostgreSQL,0,1,FN,required,"Required: REST APIs, PostgreSQL and Node.js.",The posting explicitly requires this skill.,no,,1,Missed core skills
+JD043,REST APIs,0,1,FN,required,"Required: REST APIs, PostgreSQL and Node.js.",The posting explicitly requires this skill.,no,,1,Missed core skills
+JD044,Content Writing,1,1,TP,required,"Required: SEO, Content Writing and Copy Editing.",The posting explicitly requires this skill.,no,Content Writing,1,
+JD044,Copy Editing,0,1,FN,required,"Required: SEO, Content Writing and Copy Editing.",The posting explicitly requires this skill.,no,,1,Missed core skills
+JD044,Research,1,1,TP,preferred,Bonus if you have used Research.,The employer values this as a bonus.,no,Research,1,
+JD044,SAP,1,0,FP,none,"Required: SEO, Content Writing and Copy Editing.",The posting gives no requirement or duty supporting SAP.,no,SAP,1,Invalid or unsupported tags
+JD044,SEO,1,1,TP,required,"Required: SEO, Content Writing and Copy Editing.",The posting explicitly requires this skill.,no,SEO,1,
+JD045,Canva,0,1,FN,preferred,Nice to have: Canva.,The employer calls this nice to have.,no,,1,Missed preferences
+JD045,Copywriting,0,1,FN,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD045,Email Marketing,1,1,TP,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",The role uses this skill every day.,no,Email Marketing,1,
+JD045,Social Media,1,0,FP,none,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",Outside the vocabulary. The platform category alone does not specify marketing as the activity.,yes,Social Media,0,Invalid or unsupported tags
+JD045,Social Media Marketing,0,1,FN,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",The role uses this skill every day. The broader prediction lacks this specificity.,yes,,1,Missed core skills
+JD046,Design Systems,0,1,FN,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD046,Figma,0,1,FN,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD046,Problem Solving,1,0,FP,none,"You will use User Research, Design Systems, Figma and Prototyping every day.",Outside the vocabulary. No approved equivalent.,no,Problem Solving,0,Invalid or unsupported tags
+JD046,Prototyping,1,1,TP,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",The role uses this skill every day.,no,Prototyping,1,
+JD046,User Research,1,1,TP,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",The role uses this skill every day.,no,User Research,1,
+JD046,Wireframing,1,1,TP,preferred,Nice to have: Wireframing.,The employer calls this nice to have.,no,Wireframing,1,
+JD047,Accounting,1,1,TP,preferred,Nice to have: Accounting.,"Closing the books involves Accounting, which the posting explicitly makes optional.",yes,Accounting,1,
+JD047,Financial Modelling,1,1,TP,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",The role uses this skill every day.,no,Financial Modeling,1,
+JD047,GST,1,1,TP,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",The role uses this skill every day.,no,GST,1,
+JD047,Microsoft Excel,1,1,TP,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",The role uses this skill every day.,no,Excel,1,
+JD047,SAP,1,0,FP,none,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",The posting gives no requirement or duty supporting SAP.,no,SAP,1,Invalid or unsupported tags
+JD047,Tally,1,1,TP,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",The role uses this skill every day.,no,Tally,1,
+JD048,Machine Learning,1,1,TP,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",The role uses this skill every day.,no,ML,1,
+JD048,Pandas,1,1,TP,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",The role uses this skill every day.,no,Pandas,1,
+JD048,Python,1,1,TP,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",The role uses this skill every day.,no,Python,1,
+JD048,PyTorch,1,1,TP,preferred,Bonus if you have used PyTorch.,The employer values this as a bonus.,no,PyTorch,1,
+JD048,SQL,1,1,TP,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",The role uses this skill every day.,no,SQL,1,
+JD048,Statistics,1,1,TP,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",The role uses this skill every day.,no,Statistics,1,
+JD049,Customer Support,0,1,FN,required,"You will use Microsoft Excel, Customer Support and Written English every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD049,Microsoft Excel,0,1,FN,required,"You will use Microsoft Excel, Customer Support and Written English every day.",The role uses this skill every day.,no,,1,Missed core skills
+JD049,Written English,1,1,TP,required,"You will use Microsoft Excel, Customer Support and Written English every day.",The role uses this skill every day.,no,Written English,1,
+JD049,Zendesk,1,1,TP,preferred,"Zendesk is a plus, not a must.",A plus explicitly described as optional.,no,Zendesk,1,
+JD050,HR Operations,1,1,TP,required,"Required: HR Operations, Microsoft Excel and Recruiting.",The posting explicitly requires this skill.,no,HR Operations,1,
+JD050,Interviewing,1,1,TP,preferred,Nice to have: Interviewing.,The employer calls this nice to have.,no,Interviewing,1,
+JD050,Microsoft Excel,1,1,TP,required,"Required: HR Operations, Microsoft Excel and Recruiting.",The posting explicitly requires this skill.,no,Excel,1,
+JD050,Recruiting,1,1,TP,required,"Required: HR Operations, Microsoft Excel and Recruiting.",The posting explicitly requires this skill.,no,Recruiting,1,
