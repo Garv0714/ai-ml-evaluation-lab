@@ -68,4 +68,4 @@ The check command reads the saved labels, audit, metrics and error log and fails
 
 ## Limitations
 
-These 50 synthetic postings reuse ten role templates. The results measure tag quality and cannot establish how often students find suitable jobs. The proposed prompt change remains untested.
+These 50 synthetic postings reuse ten role templates. The results measure tag quality and cannot establish how often students find suitable jobs.
