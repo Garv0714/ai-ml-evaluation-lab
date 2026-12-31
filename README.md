@@ -1,10 +1,12 @@
-# AI skill tagging evaluation
+# AI Skill Tagging Evaluation
 
 [One-page PDF report](report/evaluation_report.pdf) · [Excel workbook](outputs/skill_tagging_evaluation.xlsx) · [Evaluation labels](data/evaluated/evaluation_labels.csv) · [Python evaluator](src/evaluate.py)
 
 A student searching by a useful skill can miss a suitable internship when its tag is absent. An unsupported tag can send the same student to an unrelated job. This evaluation checks both risks across the complete set of 50 synthetic postings and 54 approved skills.
 
 ## Results
+
+The evaluator measures tag-level quality as well as exact posting matches. Use the workbook and error log to inspect the underlying decisions.
 
 The model returned **200** distinct predictions across the postings. The reference contains **228** skills. There were **170 correct tags, 30 wrong tags and 58 missing skills**.
 
